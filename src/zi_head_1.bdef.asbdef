@@ -1,0 +1,36 @@
+managed implementation in class zbp_i_head_1 unique;
+strict ( 2 );
+
+define behavior for zi_head_1 //alias <alias_name>
+persistent table zheader_tab_001
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( mandatory : create ) Lgnum, GenSeq, Truckno;
+  association item { create; }
+  mapping for zheader_tab_001
+  {
+    Lgnum = lgnum;
+    GenSeq = gen_seq;
+    Truckno = truckno;
+    Carrier = carrier;
+    Drname = drname ;
+    Drcontno = drcontno ;
+  }
+}
+
+define behavior for zi_itm_1 //alias <alias_name>
+persistent table zitem_tab_002
+lock dependent by head
+authorization dependent by head
+//etag master <field_name>
+{
+  update;
+  delete;
+  field ( readonly : update ) Seqno, Lgnum, GenSeq, Truckno;
+  association head;
+}

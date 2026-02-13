@@ -1,0 +1,4 @@
+@EndUserText.label: 'servide define head bas 01'
+define service Zsd_header_bas_01 {
+  expose zi_header_bas_01;
+}

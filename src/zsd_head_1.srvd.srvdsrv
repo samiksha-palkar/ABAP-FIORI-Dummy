@@ -1,0 +1,5 @@
+@EndUserText.label: 'service define1'
+define service Zsd_head_1 {
+  expose zi_head_1;
+  expose zi_itm_1;
+}

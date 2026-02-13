@@ -1,0 +1,58 @@
+@Metadata.layer: #CORE
+@UI: {  headerInfo : { typeName : 'Vehicle Item',
+typeNamePlural : 'Vehicle Item',
+title : { type : #STANDARD , label:'Vehicle Item', value : 'lgnum' }
+}
+}
+
+annotate entity zi_itm_1
+    with 
+{
+@UI.facet: [{ id: 'Itemdata' ,
+              purpose: #STANDARD ,
+              type: #IDENTIFICATION_REFERENCE,
+              label : 'Vehicle Item',
+              position: 10 }]
+
+
+ @UI:{ lineItem: [{ position: 10 ,
+                     label: 'Seqno' }],
+        identification: [{ position: 10 ,
+                     label: 'SeqNo' }]
+       }
+    Seqno;
+    
+      @UI:{ lineItem: [{ position: 20 ,
+                     label: 'Lgnum' }],
+        identification: [{ position: 20 ,
+                     label: 'Lgnum' }]
+       }
+    Lgnum;
+    
+          @UI:{ lineItem: [{ position: 30 ,
+                     label: 'GenSeq' }],
+        identification: [{ position: 30 ,
+                     label: 'GenSeq' }]
+       }
+    GenSeq;
+    
+              @UI:{ lineItem: [{ position: 40 ,
+                     label: 'Truckno' }],
+        identification: [{ position: 40 ,
+                     label: 'Truckno' }]
+       }
+    Truckno;
+                  @UI:{ lineItem: [{ position: 50 ,
+                     label: 'Docno' }],
+        identification: [{ position: 50 ,
+                     label: 'Docno' }]
+       }
+    Docno;
+                      @UI:{ lineItem: [{ position: 60 ,
+                     label: 'Vessel' }],
+        identification: [{ position: 60 ,
+                     label: 'Vessel' }]
+       }
+    Vessel;
+    
+}

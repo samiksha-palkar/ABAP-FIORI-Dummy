@@ -1,0 +1,68 @@
+@Metadata.layer: #PARTNER
+@UI: {  headerInfo : { typeName : 'Vehicle header',
+typeNamePlural : 'Vehicle header',
+title : { type : #STANDARD , label:'Vehicle header', value : 'lgnum' }
+}
+}
+
+annotate entity zi_head_1
+    with 
+{
+
+@UI.facet: [{ id: 'Headdata' ,
+              purpose: #STANDARD ,
+              type: #IDENTIFICATION_REFERENCE,
+              label : 'Vehicle header',
+              position: 10 },
+              
+              { id: 'Itemdata' ,
+              purpose: #STANDARD ,
+              type: #LINEITEM_REFERENCE,
+              label : 'Vehicle Item',
+              position: 20 ,
+              targetElement: 'item'}
+              
+              ]
+
+
+  @UI:{ lineItem: [{ position: 10 ,
+                     label: 'Whse No' }],
+        identification: [{ position: 10 ,
+                     label: 'Whse No' }]                     
+                     
+       }
+Lgnum;
+  @UI:{ lineItem: [{ position: 20 ,
+                     label: 'Gen Seq' }],
+        identification: [{ position: 20 ,
+                     label: 'Gen Seq' }]
+       }
+
+GenSeq;
+  @UI:{ lineItem: [{ position: 30 ,
+                     label: 'Truckno' }],
+        identification: [{ position: 30 ,
+                     label: 'Truckno' }]
+       }
+Truckno;
+  @UI:{ lineItem: [{ position: 40 ,
+                     label: 'Carrier' }],
+        identification: [{ position: 40 ,
+                     label: 'Carrier' }]
+       }
+Carrier;
+  @UI:{ lineItem: [{ position: 50 ,
+                     label: 'Drname' }],
+        identification: [{ position: 50 ,
+                     label: 'Drname' }]
+       }
+Drname;
+  @UI:{ lineItem: [{ position: 60 ,
+                     label: 'Drcontno' }],
+        identification: [{ position: 60 ,
+                     label: 'Drcontno' }]
+       }
+Drcontno;
+
+    
+}
